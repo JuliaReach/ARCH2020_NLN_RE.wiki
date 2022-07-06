@@ -1,6 +1,6 @@
-The following code shows how to we built the Julia environment for this RE.
+The following code shows how we built the Julia environment for this RE.
 
-First we `cd` to the `ARCH2020_NLN_RE` repositories's folder, and open julia in the REPL. Then type the following commands to install the specified package versions.
+First we `cd` to the `ARCH2020_NLN_RE` repository's folder and open `julia` in the REPL. Then we type the following commands to install the specified package versions.
 
 ```julia
 julia> ]
@@ -17,7 +17,7 @@ julia> ]
 
 At this point, we will find the files `ARCH2020_NLN_RE/Project.toml` and `ARCH2020_NLN_RE/Manifest.toml` with the newly created environments.
 
-In the following section we show some intermediate results obtained in that commands.
+In the following section we show some intermediate results obtained with these commands.
 
 ### Details
 
@@ -71,5 +71,4 @@ Status `~/Projects/ARCH2020_NLN_RE/Project.toml`
   [d1acc4aa] IntervalArithmetic v0.16.1 #nonrecursive_powers (https://github.com/JuliaIntervals/IntervalArithmetic.jl.git)
   [b4f0291d] LazySets v1.36.2 #mforets/union (https://github.com/JuliaReach/LazySets.jl.git)
   [1e97bd63] ReachabilityAnalysis v0.7.2 #v0.7.2 (https://github.com/JuliaReach/ReachabilityAnalysis.jl.git)
-
 ```
